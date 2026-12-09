@@ -8,6 +8,8 @@
 
 ---
 
+[![Architecture diagram of ekoulofotias/custom_parallel_accelerator](https://gitdiagram.com/ekoulofotias/custom_parallel_accelerator/diagram.png)](https://gitdiagram.com/ekoulofotias/custom_parallel_accelerator?utm_source=readme&utm_medium=picture)
+
 ## Overview
 
 <img src="top_accelerator_sch.png" alt="Top Accelerator" align="right" width="45%" style="margin-left: 20px;"/>
